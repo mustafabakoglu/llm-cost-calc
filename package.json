@@ -1,0 +1,36 @@
+{
+  "name": "llm-cost-calc",
+  "version": "1.0.0",
+  "description": "Estimate LLM token usage and API cost from local text files",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "llm-cost": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "llm",
+    "token-cost",
+    "ai-cost-calculator",
+    "openai",
+    "anthropic",
+    "gemini",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "mustafabakoglu",
+  "license": "MIT",
+  "homepage": "https://github.com/mustafabakoglu/llm-cost-calc#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafabakoglu/llm-cost-calc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafabakoglu/llm-cost-calc/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
